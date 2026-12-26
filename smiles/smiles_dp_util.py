@@ -116,8 +116,7 @@ def map_smiles_dp_to_catalog_dp(request_data, smiles_dp, dp_type) -> dc_pb2.Data
     smiles_dp.data_product_id = ""
     smiles_dp.name = ""
     smiles_dp.parent_data_product_id = ""
-    data_catalog_product.metadata = MessageToJson(smiles_dp, including_default_value_fields=False,
-                                                  preserving_proto_field_name=True)
+    data_catalog_product.metadata = MessageToJson(smiles_dp, preserving_proto_field_name=True)
 
     return data_catalog_product
 
